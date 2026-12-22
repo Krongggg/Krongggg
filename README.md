@@ -2,7 +2,6 @@
 - 👀 I’m interested in web development 
 - 🌱 I’m currently learning Javascript for now. 
 - 💞️ I’m looking to collaborate on my next side project that is a basic e-commerce platform for electronics.
-- 📫 You can reach me at my instagram account lebron.james88 or at mundalebronjames@gmail.com
 - 😄 Pronouns: He
 - ⚡ Fun fact: I am a complete beginner so I hope you can teach me because I am a self-taught developer.
 
